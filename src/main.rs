@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-adventure — CLI over the persistent adventure-item store.
 //!
 //! Commands:
