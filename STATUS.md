@@ -11,10 +11,10 @@
 - **Test Evidence:** Compiles and passes AAA unit tests
 - **Next Milestone:** Hardware and runtime integration
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
-- **Codebase Footprint:** 4 source file(s), 460 non-empty LOC, 1 dedicated test file(s), Unit/Inline Tests: Yes
-- **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
+- **Codebase Footprint:** 4 source file(s), 399 non-empty LOC, 1 dedicated test file(s), Unit/Inline Tests: Yes
+- **Rust Safety Guard:** Missing `#![forbid(unsafe_code)]`
 - **CI Workflows:** `ci.yml`, `component-ci.yml`, `test.yml`
-- **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-adventure.git` · Last Commit: `a1172c0 (2026-12-08) chore: forbid unsafe_code at crate roots` · Dirty Paths: 0
+- **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-adventure.git` · Last Commit: `7567253 (2026-12-08) docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules)` · Dirty Paths: 1
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
@@ -49,3 +49,16 @@ Architectural and reliability patterns inspired by mature open-source components
 - Stream large files/directories incrementally without loading unbounded buffers into RAM.
 - Follow Unix composability: read stdin/write stdout cleanly, errors to stderr, no unexpected side effects.
 - Test CLI flag parsing, invalid arguments, and non-zero exit codes using AAA unit/integration tests.
+
+## 4. Future Development Plan (Open-Source Inspired Roadmap)
+
+### 4.1 Immediate Actions (Stabilize & Verify)
+
+- [ ] Add `#![forbid(unsafe_code)]` to the crate root and verify `cargo clippy -- -D warnings` passes.
+- [ ] Deliver declared next milestone: Hardware and runtime integration.
+
+### 4.2 Architecture & Feature Roadmap (Developer Tools, CLI, VCS, Testing & Documentation)
+
+1. Standardize `--json` + human CLI output, deterministic exit codes, and streaming zero-alloc I/O (ripgrep/git-cliff pattern).
+2. Add comprehensive CLI integration tests covering invalid flags, stdin/stdout pipes, and non-zero failure paths.
+3. Publish shell completions, manpages, and clean `wiki/` documentation.
