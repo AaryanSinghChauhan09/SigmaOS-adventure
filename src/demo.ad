@@ -1,0 +1,19 @@
+[start] cave_entrance
+[room] cave_entrance
+name: Cave Entrance
+desc: A damp mouth in the hillside.
+exits: in=great_hall
+[room] great_hall
+name: Great Hall
+desc: Torchlight flickers on stone walls.
+exits: out=cave_entrance, north=armory
+[item] torch
+name: Torch
+desc: Still lit.
+in: cave_entrance
+takeable: yes
+[item] sword
+name: Rusty Sword
+desc: Better than nothing.
+in: great_hall
+takeable: yes

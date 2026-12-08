@@ -8,3 +8,7 @@ description = "SigmaOS adventure component"
 [lib]
 name = "adventure"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-adventure"
+path = "src/main.rs"
