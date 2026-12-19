@@ -1,6 +1,6 @@
 ---
 name: sigmaos-adventure-maintenance
-description: Maintain SigmaOS-adventure (system): Adventure component for SigmaOS
+description: "Maintain SigmaOS-adventure (system): Adventure component for SigmaOS"
 ---
 
 # SigmaOS-adventure Maintenance & Parity Skill
