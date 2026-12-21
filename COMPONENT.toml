@@ -3,7 +3,7 @@ name = "SigmaOS-adventure"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Adventure component for SigmaOS"
+description = "text-adventure world model"
 upstream = []
 
 [contract]
