@@ -6,7 +6,7 @@ text-adventure world model
 
 SigmaOS-adventure is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `SigmaOS-adventure`, `sigmaos-adventure`
 
 **Depends on:** `SigmaOS-system`
 
