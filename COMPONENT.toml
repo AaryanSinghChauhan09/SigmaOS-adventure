@@ -7,7 +7,7 @@ description = "text-adventure world model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-adventure", "sigmaos-adventure"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
