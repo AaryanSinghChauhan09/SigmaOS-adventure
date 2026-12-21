@@ -1,6 +1,6 @@
 # SigmaOS-adventure Component Wiki
 
-Adventure component for SigmaOS
+text-adventure world model
 
 ## Overview
 
