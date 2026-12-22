@@ -1,6 +1,6 @@
 # SigmaOS-adventure
 
-- **Description:** Adventure component for SigmaOS
+- **Description:** text-adventure world model
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~334 non-empty LOC
 - **Tests:** `tests/` present

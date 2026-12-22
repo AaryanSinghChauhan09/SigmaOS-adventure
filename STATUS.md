@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Adventure component for SigmaOS
+- **Description:** text-adventure world model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-adventure` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
