@@ -3,7 +3,7 @@ name = "SigmaOS-adventure"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS adventure component"
+description = "text-adventure world model"
 
 [lib]
 name = "adventure"
